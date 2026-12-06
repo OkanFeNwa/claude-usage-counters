@@ -1,0 +1,8 @@
+{
+  "name": "contatori",
+  "version": "1.1.0",
+  "description": "Context, weekly and session usage percentages in the Claude Code status line.",
+  "author": { "name": "OkanFeNwa" },
+  "license": "MIT",
+  "repository": "https://github.com/OkanFeNwa/claude-usage-counters"
+}

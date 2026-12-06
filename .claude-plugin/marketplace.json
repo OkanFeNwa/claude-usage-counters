@@ -1,0 +1,12 @@
+{
+  "name": "claude-usage-counters",
+  "description": "Usage percentages for the Claude Code status line.",
+  "owner": { "name": "OkanFeNwa" },
+  "plugins": [
+    {
+      "name": "contatori",
+      "source": "./",
+      "description": "Context, weekly and session usage percentages in the Claude Code status line."
+    }
+  ]
+}
