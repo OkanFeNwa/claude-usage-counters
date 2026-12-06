@@ -1,8 +1,17 @@
 {
   "name": "contatori",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Context, weekly and session usage percentages in the Claude Code status line.",
   "author": { "name": "OkanFeNwa" },
   "license": "MIT",
-  "repository": "https://github.com/OkanFeNwa/claude-usage-counters"
+  "repository": "https://github.com/OkanFeNwa/claude-usage-counters",
+  "userConfig": {
+    "language": {
+      "type": "string",
+      "title": "Language",
+      "description": "Language of the labels: it, en, es, fr or de.",
+      "default": "it",
+      "options": ["it", "en", "es", "fr", "de"]
+    }
+  }
 }
